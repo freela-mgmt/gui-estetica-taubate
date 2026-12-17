@@ -1,0 +1,27 @@
+{
+  "brand": "Gui",
+  "sub": "Estética Automotiva",
+  "title": "O brilho mora|nos detalhes.",
+  "desc": "Lavagem automotiva no Residencial Santa Izabel, em Taubaté.",
+  "cta": "Consultar lavagem",
+  "section": "Cada ângulo conta",
+  "items": [
+    [
+      "Carroceria",
+      "Conte como está a pintura e consulte as opções de lavagem externa."
+    ],
+    [
+      "Rodas",
+      "Mostre em uma foto os pontos que precisam de mais atenção."
+    ],
+    [
+      "Detalhes externos",
+      "Indique os pontos de acúmulo de sujeira e combine os cuidados antes da lavagem."
+    ]
+  ],
+  "address": "Rua Expedicionário Benedicto Fulieri, 80 - Res. Santa Izabel, Taubaté - SP, 12053-260",
+  "number": "5512974097305",
+  "name": "Gui Estética automotiva",
+  "slug": "gui-estetica-taubate",
+  "mode": "B"
+}

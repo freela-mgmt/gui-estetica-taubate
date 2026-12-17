@@ -1,0 +1,1 @@
+Emil · entrada única e curta para guiar a leitura. Explorador de detalhe com foco no veículo, seleção manual entre três ângulos. Controle de seleção imediato, transições de 220 ms, foco visível, sem captura de rolagem. Sem som.

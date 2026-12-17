@@ -1,0 +1,3 @@
+https://explore.auravinyl.com/
+{'stage': 'Explorador de detalhe com foco no veículo, seleção manual entre três ângulos.', 'source': 'Explorador tridimensional de películas e reflexos na carroceria', 'measurement': 'reference/{1366,390}dom.json + states quando acessíveis. Dimensões em CSS px. Capturas parciais por banners, loaders ou contexto WebGL. Velocidades originais desconhecidas.', 'adaptation': 'Abertura, três motivos de contato, rotas. Sem loja, preços, jogo ou 3D. Fotografias ilustrativas em cover.', 'slots': [6873123, 6873080, 6872172], 'progress': 'entrada 1.1s, seleção manual por botão', 'catalog': 'B', 'applied': 'B'}
+Movimento reduzido e economia de dados mantêm a primeira imagem. Composição editável em research/gui-estetica-taubate/motion. 
